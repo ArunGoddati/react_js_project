@@ -1,0 +1,120 @@
+/* Mobile-first styles */
+.doctor-card {
+  background-color: #FFF7E2;
+  border-radius: 20px;
+  padding: 1.5rem;
+  max-width: 320px;
+  margin: 1rem auto;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.doctor-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+
+.rating-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: black;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 0.5rem 0;
+}
+
+.icon {
+  margin-right: 6px;
+  color: #646665;
+}
+
+p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #646665;
+}
+
+.consultation-options {
+  display: flex;
+  gap: 10px;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.option-btn {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-size:7px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width:150px;
+  height:40px;
+  background-size:cover;
+}
+
+.view-profile {
+  padding: 10px;
+  width: 100%;
+  border: 2px solid #24562e;
+  border-radius: 8px;
+  background: white;
+  color: #24562e;
+  font-weight: bold;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.book-now {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: #24562e;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.spanElement{
+    color: #24562e;
+    font-weight:bold;
+    font-size:10px;
+}
+
+/* Responsive grid layout */
+@media (min-width: 768px) {
+  .doctor-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .bookingCardSection{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+  }
+}
+.star-icon{
+    color:#EFDA3B;
+}

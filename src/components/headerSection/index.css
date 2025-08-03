@@ -1,0 +1,42 @@
+.header_section{
+    display:flex;
+    flex-direction: row;
+    justify-content:space-around;
+    align-items: center;
+    background-color:#FFF7E2;
+    height:100px;
+    background-size: cover;
+    margin:0;
+}
+.unOrderList{
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    list-style-type:none;
+}
+.mainHeading{
+    font-size:10px;
+    color: #3A643B;
+}
+li {
+  font-size:10px;
+  padding-left:5px;  
+}
+button{
+    width:65px;
+    height:30px;
+}
+.signUpButton{
+    background-color:#3A643B;
+    color:#ffffff;
+    margin-left:5px;
+    border-radius: 2px;
+    border-width:0px;
+}
+.loginButton{
+    background-color: none;
+    color: #3A643B;
+    border-color: #3A643B;
+    border-radius:2px;
+}

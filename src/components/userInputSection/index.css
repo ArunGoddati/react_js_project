@@ -1,0 +1,73 @@
+.userInputSection{
+    background-color:#EAF2EA;
+    background-size:cover;
+    height:150px;
+    margin-top:0;
+    padding:0;
+}
+.userMainHeading{
+    color: #000000;
+    font-size:15px;
+    text-align:center;
+}
+
+/* LocationSearchBox.css */
+.location-search-container {
+  display: flex;
+  flex-direction: row;
+  gap:5px;
+  padding:10px;
+}
+
+.dropdown-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.location-dropdown {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.search-input {
+  width: 250px;
+  font-size:10px;
+  height:30px;
+}
+
+.arrow-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #333;
+  cursor: pointer;
+}
+
+/* Desktop view */
+@media (min-width: 768px) {
+  .location-search-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .location-dropdown,
+  .search-input {
+    min-width: 200px;
+  }
+
+  .input-wrapper {
+    flex: 1;
+    margin-left: 1rem;
+  }
+  .search-input{
+    width:500px;
+  }
+
+}

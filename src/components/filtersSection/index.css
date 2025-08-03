@@ -1,0 +1,32 @@
+/* FilterRow.css */
+.filter-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 1rem;
+}
+
+.dropdown {
+  padding: 0.5rem;
+  font-size: 1rem;
+  width: 100%;
+  background-color:#F3F3F3;
+  border:none;
+  padding:10px;
+  border-radius:5px;
+}
+
+/* Responsive for larger screens */
+@media (min-width: 768px) {
+  .filter-container {
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .dropdown {
+    flex: 1;
+    min-width: 150px;
+    max-width: 200px;
+  }
+}
